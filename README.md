@@ -53,5 +53,3 @@ If you would like to improve this project, feel free to open an issue or submit 
 ## License
 
 This project is open source and available under the MIT License.
-# World2r-Website
-# World2r-Website
